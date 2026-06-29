@@ -36,12 +36,20 @@ The standard `tkinter` module is also used.
 
 ## Run
 
+### 1. Source code version
+
 1. Install the required packages.
 2. Run the main file:
 
 ```bash
-python Python_files/self_projects/Draw_String.py
+python draw_string.py
 ```
+
+### 2. Releases version
+
+1. Install the zip folder from the Releases.
+2. Unzip it and open it.
+3. Run the application file -> draw_string.exe (for windows)
 
 ## Usage
 
